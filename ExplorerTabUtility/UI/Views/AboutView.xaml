@@ -295,7 +295,7 @@
 
                         <Grid>
                             <Grid.ColumnDefinitions>
-                                <ColumnDefinition Width="82" />
+                                <ColumnDefinition Width="Auto" MinWidth="82" />
                                 <ColumnDefinition Width="*" />
                             </Grid.ColumnDefinitions>
                             <Grid.RowDefinitions>
@@ -307,21 +307,21 @@
                                 <RowDefinition Height="Auto" />
                             </Grid.RowDefinitions>
 
-                            <TextBlock Grid.Row="0" Grid.Column="0" Margin="0,3" FontSize="11.5"
+                            <TextBlock Grid.Row="0" Grid.Column="0" Margin="0,3,10,3" FontSize="11.5"
                                        Text="{DynamicResource L_About_Label_Version}"
                                        Foreground="{StaticResource TextTertiaryBrush}" />
                             <TextBlock Grid.Row="0" Grid.Column="1" Margin="0,3" FontSize="11.5"
                                        x:Name="TxtVersionInfo" FontWeight="SemiBold"
                                        Foreground="{StaticResource TextPrimaryBrush}" />
 
-                            <TextBlock Grid.Row="1" Grid.Column="0" Margin="0,3" FontSize="11.5"
+                            <TextBlock Grid.Row="1" Grid.Column="0" Margin="0,3,10,3" FontSize="11.5"
                                        Text="{DynamicResource L_About_Label_Runtime}"
                                        Foreground="{StaticResource TextTertiaryBrush}" />
                             <TextBlock Grid.Row="1" Grid.Column="1" Margin="0,3" FontSize="11.5"
                                        x:Name="TxtRuntime" TextTrimming="CharacterEllipsis"
                                        Foreground="{StaticResource TextPrimaryBrush}" />
 
-                            <TextBlock Grid.Row="2" Grid.Column="0" Margin="0,3" FontSize="11.5"
+                            <TextBlock Grid.Row="2" Grid.Column="0" Margin="0,3,10,3" FontSize="11.5"
                                        Text="{DynamicResource L_About_Label_Maintainer}"
                                        Foreground="{StaticResource TextTertiaryBrush}" />
                             <TextBlock Grid.Row="2" Grid.Column="1" Margin="0,3" FontSize="11.5"
@@ -329,7 +329,7 @@
                                        Style="{StaticResource AboutLinkStyle}"
                                        MouseLeftButtonUp="OpenMaintainerLink" />
 
-                            <TextBlock Grid.Row="3" Grid.Column="0" Margin="0,3" FontSize="11.5"
+                            <TextBlock Grid.Row="3" Grid.Column="0" Margin="0,3,10,3" FontSize="11.5"
                                        Text="{DynamicResource L_About_Label_Repository}"
                                        Foreground="{StaticResource TextTertiaryBrush}" />
                             <TextBlock Grid.Row="3" Grid.Column="1" Margin="0,3" FontSize="11.5"
@@ -337,14 +337,14 @@
                                        Style="{StaticResource AboutLinkStyle}"
                                        MouseLeftButtonUp="OpenProjectPageLink" />
 
-                            <TextBlock Grid.Row="4" Grid.Column="0" Margin="0,3" FontSize="11.5"
+                            <TextBlock Grid.Row="4" Grid.Column="0" Margin="0,3,10,3" FontSize="11.5"
                                        Text="{DynamicResource L_About_Label_License}"
                                        Foreground="{StaticResource TextTertiaryBrush}" />
                             <TextBlock Grid.Row="4" Grid.Column="1" Margin="0,3" FontSize="11.5"
                                        Text="MIT License"
                                        Foreground="{StaticResource TextPrimaryBrush}" />
 
-                            <TextBlock Grid.Row="5" Grid.Column="0" Margin="0,3" FontSize="11.5"
+                            <TextBlock Grid.Row="5" Grid.Column="0" Margin="0,3,10,3" FontSize="11.5"
                                        Text="{DynamicResource L_About_Label_Upstream}"
                                        Foreground="{StaticResource TextTertiaryBrush}" />
                             <TextBlock Grid.Row="5" Grid.Column="1" Margin="0,3" FontSize="11.5"

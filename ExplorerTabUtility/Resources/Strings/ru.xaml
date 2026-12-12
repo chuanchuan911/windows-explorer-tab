@@ -1,0 +1,173 @@
+<!--
+    Строки интерфейса на русском языке.
+
+    Все ключи должны точно совпадать с en.xaml (проверяется через ETU-verify/packaging/check-strings.ps1).
+    Символы значков (&#xE713; и т. д.) относятся к Segoe MDL2 Assets — не изменяйте их.
+-->
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:sys="clr-namespace:System;assembly=mscorlib">
+
+    <!-- ===================== Приложение ===================== -->
+    <sys:String x:Key="L_App_Title">Windows Explorer Tab</sys:String>
+
+    <!-- ===================== Навигация ===================== -->
+    <sys:String x:Key="L_Nav_Shortcuts">&#x1F5F2;  Горячие клавиши</sys:String>
+    <sys:String x:Key="L_Nav_Preferences">&#xE713;  Настройки</sys:String>
+    <sys:String x:Key="L_Nav_About">&#xE939;  О программе</sys:String>
+    <sys:String x:Key="L_Tip_OpenAppMenu">Открыть меню приложения</sys:String>
+    <sys:String x:Key="L_Tip_NavShortcuts">Настройка сочетаний клавиш и мыши</sys:String>
+    <sys:String x:Key="L_Tip_NavPreferences">Настройка параметров приложения</sys:String>
+    <sys:String x:Key="L_Tip_NavAbout">О приложении и поддержке</sys:String>
+
+    <!-- ===================== Заголовки страниц ===================== -->
+    <sys:String x:Key="L_Header_Shortcuts">Горячие клавиши</sys:String>
+    <sys:String x:Key="L_Header_Preferences">Настройки</sys:String>
+    <sys:String x:Key="L_Header_AppSettings">Параметры приложения</sys:String>
+    <sys:String x:Key="L_Header_About">О программе</sys:String>
+
+    <!-- ===================== Страница горячих клавиш ===================== -->
+    <sys:String x:Key="L_Btn_New">СОЗДАТЬ</sys:String>
+    <sys:String x:Key="L_Btn_Import">ИМПОРТ</sys:String>
+    <sys:String x:Key="L_Btn_Export">ЭКСПОРТ</sys:String>
+    <sys:String x:Key="L_Btn_Save">СОХРАНИТЬ</sys:String>
+    <sys:String x:Key="L_Btn_AutoSave">Автосохранение</sys:String>
+    <sys:String x:Key="L_Tip_New">Создать новый профиль</sys:String>
+    <sys:String x:Key="L_Tip_Import">Импортировать профили из файла</sys:String>
+    <sys:String x:Key="L_Tip_Export">Экспортировать профили в файл</sys:String>
+    <sys:String x:Key="L_Tip_Save">Сохранить все изменения профилей</sys:String>
+    <sys:String x:Key="L_Tip_AutoSave">Автоматически сохранять профили при закрытии окна</sys:String>
+
+    <!-- ===================== Страница настроек ===================== -->
+    <sys:String x:Key="L_Pref_Language">Язык</sys:String>
+    <sys:String x:Key="L_Tip_Language">Язык интерфейса приложения</sys:String>
+
+    <sys:String x:Key="L_Pref_StartWithWindows">Запускать вместе с Windows</sys:String>
+    <sys:String x:Key="L_Tip_StartWithWindows">Автоматически запускать Windows Explorer Tab при входе в Windows</sys:String>
+
+    <sys:String x:Key="L_Pref_MergeOpenWindows">Объединять открытые окна при запуске</sys:String>
+    <sys:String x:Key="L_Tip_MergeOpenWindows">При запуске переносит все уже открытые окна Проводника во вкладки одного окна</sys:String>
+
+    <sys:String x:Key="L_Pref_AutoUpdate">Автообновление</sys:String>
+    <sys:String x:Key="L_Tip_AutoUpdate">Автоматически проверять обновления при запуске</sys:String>
+
+    <sys:String x:Key="L_Pref_ThemeIssues">У меня проблемы с темой</sys:String>
+    <sys:String x:Key="L_Tip_ThemeIssues">Использовать альтернативный способ скрытия окон для сохранения вашей темы Проводника.&#x0a;Включите, если возникают проблемы с оформлением</sys:String>
+
+    <sys:String x:Key="L_Pref_SaveClosedHistory">Сохранять историю закрытых окон</sys:String>
+    <sys:String x:Key="L_Tip_SaveClosedHistory">Сохраняет историю закрытых окон для повторного открытия (ReopenClosed, поиск вкладок)</sys:String>
+
+    <sys:String x:Key="L_Pref_RememberOpenFolders">Восстанавливать папки прошлой сессии</sys:String>
+    <sys:String x:Key="L_Tip_RememberOpenFolders">Запоминает открытые папки при завершении работы, выходе или закрытии всех окон и предлагает открыть их снова</sys:String>
+
+    <sys:String x:Key="L_Pref_HideTrayIcon">Скрыть значок в трее</sys:String>
+    <sys:String x:Key="L_Tip_HideTrayIcon">Скрыть значок в области уведомлений</sys:String>
+
+    <!-- ===================== Строка состояния ===================== -->
+    <sys:String x:Key="L_Status_WindowHook">Хук окон</sys:String>
+    <sys:String x:Key="L_Status_ReuseTabs">Повтор вкладок</sys:String>
+    <sys:String x:Key="L_Status_KeyboardHook">Хук клавиш</sys:String>
+    <sys:String x:Key="L_Status_MouseHook">Хук мыши</sys:String>
+
+    <!-- ===================== Меню трея ===================== -->
+    <sys:String x:Key="L_Tray_Tooltip">Windows Explorer Tab: открывать новые окна во вкладках.</sys:String>
+    <sys:String x:Key="L_Tray_KeyboardHook">Хук клавиатуры</sys:String>
+    <sys:String x:Key="L_Tray_MouseHook">Хук мыши</sys:String>
+    <sys:String x:Key="L_Tray_WindowHook">Хук окон</sys:String>
+    <sys:String x:Key="L_Tray_ReuseTabs">Повторно использовать вкладки</sys:String>
+    <sys:String x:Key="L_Tray_AddToStartup">Добавить в автозагрузку</sys:String>
+    <sys:String x:Key="L_Tray_CheckForUpdates">Проверить обновления</sys:String>
+    <sys:String x:Key="L_Tray_Settings">Настройки</sys:String>
+    <sys:String x:Key="L_Tray_Exit">Выход</sys:String>
+    <sys:String x:Key="L_Tip_TrayKeyboardHook">Включить или отключить горячие клавиши клавиатуры</sys:String>
+    <sys:String x:Key="L_Tip_TrayMouseHook">Включить или отключить горячие клавиши мыши</sys:String>
+    <sys:String x:Key="L_Tip_TrayWindowHook">Переключить автоматическое открытие новых окон Проводника во вкладках</sys:String>
+    <sys:String x:Key="L_Tip_TrayReuseTabs">Переключаться на существующую вкладку вместо создания дубликата</sys:String>
+    <sys:String x:Key="L_Tip_TrayAddToStartup">Автоматически запускать Windows Explorer Tab с Windows</sys:String>
+    <sys:String x:Key="L_Tip_TrayCheckForUpdates">Проверить наличие новой версии</sys:String>
+    <sys:String x:Key="L_Tip_TraySettings">Открыть окно настроек</sys:String>
+    <sys:String x:Key="L_Tip_TrayExit">Закрыть Windows Explorer Tab и остановить все хуки</sys:String>
+
+    <!-- ===================== Строка профиля ===================== -->
+    <sys:String x:Key="L_Tip_ProfileEnabled">Включить или отключить этот профиль</sys:String>
+    <sys:String x:Key="L_Tip_ProfileName">Название профиля</sys:String>
+    <sys:String x:Key="L_Tip_ProfileHotkeys">Клавиши клавиатуры или кнопки мыши. Нажмите для записи нового сочетания.</sys:String>
+    <sys:String x:Key="L_Tip_ProfileScope">Область: Глобально (везде) или только при активном Проводнике</sys:String>
+    <sys:String x:Key="L_Tip_ProfileAction">Действие при нажатии сочетания</sys:String>
+    <sys:String x:Key="L_Tip_ProfileLocation">Путь для открытия (папка, файл, сайт, CLSID)</sys:String>
+    <sys:String x:Key="L_Tip_ProfileDelay">Задержка в миллисекундах перед выполнением действия</sys:String>
+    <sys:String x:Key="L_Tip_ProfileMore">Показать дополнительные параметры</sys:String>
+    <sys:String x:Key="L_Tip_ProfileDelete">Удалить этот профиль</sys:String>
+    <sys:String x:Key="L_Label_Delay">Задержка</sys:String>
+    <sys:String x:Key="L_Label_Handled">Перехват</sys:String>
+    <sys:String x:Key="L_Tip_Handled">Блокировать передачу сочетания другим приложениям</sys:String>
+    <sys:String x:Key="L_Label_Tab">Вкладка</sys:String>
+    <sys:String x:Key="L_Tip_Tab">Открывать во вкладке вместо нового окна</sys:String>
+
+    <!-- Подсказки в полях -->
+    <sys:String x:Key="L_Placeholder_Name">Название</sys:String>
+    <sys:String x:Key="L_Placeholder_Hotkeys">Сочетание</sys:String>
+    <sys:String x:Key="L_Placeholder_Location">Путь</sys:String>
+
+    <!-- ===================== Поиск вкладок ===================== -->
+    <sys:String x:Key="L_Tip_ClearClosedHistory">Очистить историю закрытых окон</sys:String>
+    <sys:String x:Key="L_Dlg_ClearHistoryTitle">Подтверждение очистки</sys:String>
+    <sys:String x:Key="L_Dlg_ClearHistoryText">Вы действительно хотите очистить историю закрытых окон?</sys:String>
+
+    <!-- ===================== Кнопки диалогов ===================== -->
+    <sys:String x:Key="L_Btn_OK">ОК</sys:String>
+    <sys:String x:Key="L_Btn_Cancel">Отмена</sys:String>
+    <sys:String x:Key="L_Btn_Yes">Да</sys:String>
+    <sys:String x:Key="L_Btn_No">Нет</sys:String>
+
+    <!-- ===================== Диалоги ===================== -->
+    <sys:String x:Key="L_Msg_ShowAppHotkey">Вы можете снова показать приложение, нажав {0}</sys:String>
+    <sys:String x:Key="L_Msg_NeedToggleHotkey">Нельзя скрыть значок в трее, пока не задано сочетание для переключения видимости.</sys:String>
+    <sys:String x:Key="L_Msg_RestoreWindows">Восстановить ранее открытые окна?</sys:String>
+    <sys:String x:Key="L_Msg_AnotherInstance">Другой экземпляр уже запущен.&#x0a;Проверьте область уведомлений.</sys:String>
+
+    <!-- ===================== Описания действий ===================== -->
+    <sys:String x:Key="HotKeyAction_Open">Открывает новую вкладку или окно по указанному пути.</sys:String>
+    <sys:String x:Key="HotKeyAction_Duplicate">Дублирует текущую вкладку.</sys:String>
+    <sys:String x:Key="HotKeyAction_ReopenClosed">Снова открывает последнюю закрытую папку.</sys:String>
+    <sys:String x:Key="HotKeyAction_TabSearch">Открывает поиск по вкладкам для быстрого переключения.</sys:String>
+    <sys:String x:Key="HotKeyAction_NavigateBack">Перейти назад.</sys:String>
+    <sys:String x:Key="HotKeyAction_NavigateUp">Перейти на уровень вверх.</sys:String>
+    <sys:String x:Key="HotKeyAction_NavigateForward">Перейти вперёд.</sys:String>
+    <sys:String x:Key="HotKeyAction_SetTargetWindow">Назначает окно для приёма новых вкладок.</sys:String>
+    <sys:String x:Key="HotKeyAction_ToggleWinHook">Включает или отключает хук окон.</sys:String>
+    <sys:String x:Key="HotKeyAction_ToggleReuseTabs">Переключает повторное использование вкладок.</sys:String>
+    <sys:String x:Key="HotKeyAction_ToggleVisibility">Показывает или скрывает приложение.</sys:String>
+    <sys:String x:Key="HotKeyAction_DetachTab">Выносит текущую вкладку в отдельное окно.</sys:String>
+    <sys:String x:Key="HotKeyAction_SnapRight">Прикрепляет текущее окно к правому краю.</sys:String>
+    <sys:String x:Key="HotKeyAction_SnapLeft">Прикрепляет текущее окно к левому краю.</sys:String>
+    <sys:String x:Key="HotKeyAction_SnapUp">Прикрепляет текущее окно к верхнему краю.</sys:String>
+    <sys:String x:Key="HotKeyAction_SnapDown">Прикрепляет текущее окно к нижнему краю.</sys:String>
+
+    <!-- ===================== Область действия ===================== -->
+    <sys:String x:Key="HotkeyScope_Global">Глобально</sys:String>
+    <sys:String x:Key="HotkeyScope_FileExplorer">Только Проводник</sys:String>
+
+    <!-- ===================== О программе ===================== -->
+    <sys:String x:Key="L_About_Badge_OpenSource">MIT Open Source</sys:String>
+    <sys:String x:Key="L_About_Subtitle">Лёгкий менеджер вкладок Проводника Windows 11 · оптимизированная сборка</sys:String>
+    <sys:String x:Key="L_About_Section_Info">О проекте и лицензии</sys:String>
+    <sys:String x:Key="L_About_Section_Features">Ключевые улучшения</sys:String>
+    <sys:String x:Key="L_About_Label_Version">Версия</sys:String>
+    <sys:String x:Key="L_About_Label_Runtime">Среда</sys:String>
+    <sys:String x:Key="L_About_Label_Maintainer">Автор форка</sys:String>
+    <sys:String x:Key="L_About_Label_Repository">Репозиторий</sys:String>
+    <sys:String x:Key="L_About_Label_License">Лицензия</sys:String>
+    <sys:String x:Key="L_About_Label_Upstream">Основа</sys:String>
+    <sys:String x:Key="L_About_Feature_AutoTab">Собирает новые окна Проводника во вкладки и переиспользует открытые</sys:String>
+    <sys:String x:Key="L_About_Feature_Perf">Низкая нагрузка в фоне (~0,3 % CPU/ядро в стабильном режиме)</sys:String>
+    <sys:String x:Key="L_About_Feature_Session">Объединение окон при запуске и восстановление прошлой сессии</sys:String>
+    <sys:String x:Key="L_About_Feature_Reliability">Безопасное завершение, атомарная запись и хуки без блокировок</sys:String>
+    <sys:String x:Key="L_About_Feature_Hotkeys">10 языков на лету, синхр. автозапуска, поиск вкладок и хоткеи</sys:String>
+    <sys:String x:Key="L_About_Feature_NoPatch">На базе родных вкладок Windows 11 — без патчей системы</sys:String>
+    <sys:String x:Key="L_About_Btn_GitHub">GitHub</sys:String>
+    <sys:String x:Key="L_About_Btn_Issues">Задачи</sys:String>
+    <sys:String x:Key="L_About_Btn_Updates">Обновить</sys:String>
+    <sys:String x:Key="L_About_Footer">Открытый код по лицензии MIT · Форк w4po/ExplorerTabUtility v2.5.0 · Поддержка: chuanchuan911</sys:String>
+
+</ResourceDictionary>

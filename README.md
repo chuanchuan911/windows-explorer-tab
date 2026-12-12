@@ -9,6 +9,7 @@
 [![Release](https://img.shields.io/badge/release-v1.0.0-00838F?style=flat-square)](https://github.com/chuanchuan911/windows-explorer-tab/releases/tag/v1.0.0)
 [![License](https://img.shields.io/badge/license-MIT-43A047?style=flat-square)](LICENSE)
 [![Platform](https://img.shields.io/badge/platform-Windows%2011-0078D4?style=flat-square&logo=windows11&logoColor=white)](https://github.com/chuanchuan911/windows-explorer-tab)
+[![Languages](https://img.shields.io/badge/languages-10-00838F?style=flat-square)](#-多语言支持--localization)
 [![Runtime](https://img.shields.io/badge/.NET-9.0%20%7C%204.8.1-512BD4?style=flat-square&logo=dotnet&logoColor=white)](https://github.com/chuanchuan911/windows-explorer-tab)
 [![Upstream](https://img.shields.io/badge/based%20on-w4po%2FExplorerTabUtility%20v2.5.0-393E46?style=flat-square)](https://github.com/w4po/ExplorerTabUtility)
 
@@ -37,8 +38,29 @@
 | 🗂️ **启动合并散落窗口** | 程序启动时自动将桌面上已散落的多个资源管理器窗口收进同一窗口；迁移校验不全时**绝不关闭源窗口**，确保不丢目录。 |
 | 💾 **会话快照恢复** | 独立 `SessionWindows` 存储 + 10 秒突发关闭窗，记住关机、注销、退出或关光所有窗口时仍打开的文件夹，下次启动询问恢复，且不清空内存中的最近关闭历史（`Shift+Ctrl+T` 依然可用）。 |
 | 🛡️ **稳定性与并发重构** | 修复关机/注销 COM 拆解导致的 `0xe0434352` 崩溃；配置 500ms 去抖 + 全锁 + 临时文件原子替换落盘；低级键鼠钩子改用**无锁不可变热键快照**；全面补齐 `_windowEntryDictLock` 与防 COM 重复释放；修复录制热键钩子泄漏、数字框双倍步长、剪贴板占用异常、含 `%` 目录名报错等 15+ 处隐蔽缺陷。 |
-| 🌐 **中英双语 & 新界面** | 内置 `简体中文` / `English` 即时切换（无需重启、默认跟随系统）；全新双栏「关于」页（默认窗口一屏完整展示）；设置页新增「开机自动启动」并与托盘菜单双向同步。 |
+| 🌐 **10 国多语言 & 新界面** | 内置 **10 种语言**即时切换（`English` / `简体中文` / `繁體中文` / `日本語` / `한국어` / `Deutsch` / `Français` / `Español` / `Português (Brasil)` / `Русский`，默认自动跟随系统区域语言，支持英文基础兜底，无需重启）；全新双栏「关于」页；设置页新增「开机自动启动」并与托盘菜单双向同步。 |
 | 📦 **安装器修复** | 修复 Inno Setup 安装器在 PowerShell 7 环境下 `Expand-Archive` 受 `PSModulePath` 污染失败的问题，改为直接调用 .NET `ZipFile` 解压。 |
+
+---
+
+## 🌐 多语言支持 / Localization
+
+内置 **10 种语言**，首次启动自动匹配 Windows 系统显示语言（含区域回退，例如 `zh-HK`/`zh-MO` → `繁體中文`、`zh-SG` → `简体中文`、`pt-PT` → `Português (Brasil)`），并可在「首选项 → 语言」随时热切换且自动保留英文底表兜底：
+
+| 语言 / Language | 代码 / Code | 字典文件 / Dictionary |
+| --- | :---: | --- |
+| English | `en` | `ExplorerTabUtility/Resources/Strings/en.xaml` |
+| 简体中文 | `zh-CN` | `ExplorerTabUtility/Resources/Strings/zh-CN.xaml` |
+| 繁體中文 | `zh-TW` | `ExplorerTabUtility/Resources/Strings/zh-TW.xaml` |
+| 日本語 | `ja` | `ExplorerTabUtility/Resources/Strings/ja.xaml` |
+| 한국어 | `ko` | `ExplorerTabUtility/Resources/Strings/ko.xaml` |
+| Deutsch | `de` | `ExplorerTabUtility/Resources/Strings/de.xaml` |
+| Français | `fr` | `ExplorerTabUtility/Resources/Strings/fr.xaml` |
+| Español | `es` | `ExplorerTabUtility/Resources/Strings/es.xaml` |
+| Português (Brasil) | `pt-BR` | `ExplorerTabUtility/Resources/Strings/pt-BR.xaml` |
+| Русский | `ru` | `ExplorerTabUtility/Resources/Strings/ru.xaml` |
+
+> 💡 欢迎 PR 贡献更多语言：复制 `en.xaml` 翻译并在 `LocalizationManager.AvailableLanguages` 注册 1 行即可自动出现在语言下拉框中。
 
 ---
 
@@ -93,7 +115,7 @@
 - **-88% Background CPU Usage**: Splits liveness polling from full process enumeration (`ProcessWatcher`), adds exponential backoff polling, `[ThreadStatic]` class name buffers, `WINEVENT_SKIPOWNPROCESS`, and cached `SearchForTab` lookups — measured at **0.335% single-core CPU** (0.0105% system) over a continuous **5-day run**.
 - **Shutdown Crash Fix (`0xe0434352`)**: Isolates every COM unsubscription/release step during `SessionEnding` / `Application.Exit` with idempotent teardown.
 - **Concurrency & Reliability Hardening**: Atomic temp-file settings writes, lock-free immutable hotkey snapshots for low-level keyboard/mouse hooks, full dictionary locking, recording hook cleanup on control unload, and 32-bit `TickCount` rollover safety.
-- **New Features**: Instant **English / 简体中文** UI switching, **Merge open windows at startup**, **Restore folders from last session** (10s close-burst window + preserved recently-closed history), **Start with Windows** preference sync, and a compact two-column **About** page.
+- **New Features**: Instant **10-language UI** (`English`, `简体中文`, `繁體中文`, `日本語`, `한국어`, `Deutsch`, `Français`, `Español`, `Português (Brasil)`, `Русский`) with OS culture auto-detection and English fallback, **Merge open windows at startup**, **Restore folders from last session** (10s close-burst window + preserved recently-closed history), **Start with Windows** preference sync, and a compact two-column **About** page.
 
 ### Building from Source
 Requires Visual Studio / MSBuild (for COM interop `tlbimp`) and .NET 9 SDK:

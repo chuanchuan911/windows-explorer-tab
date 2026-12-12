@@ -108,20 +108,30 @@ public partial class MainWindow : Window
         _hookManager.SetReuseTabs(SettingsManager.ReuseTabs);
     }
 
-    /// <summary>Selects the active language in the combo box without treating it as a user change.</summary>
+    /// <summary>Populates and selects the active language without treating it as a user change.</summary>
     private void InitializeLanguageSelector()
     {
         _isInitializingLanguage = true;
         try
         {
-            foreach (var item in CbLanguage.Items)
-            {
-                if (item is not ComboBoxItem { Tag: string code } || code != LocalizationManager.CurrentLanguage)
-                    continue;
+            CbLanguage.Items.Clear();
+            ComboBoxItem? activeItem = null;
 
-                CbLanguage.SelectedItem = item;
-                break;
+            foreach (var option in LocalizationManager.AvailableLanguages)
+            {
+                var item = new ComboBoxItem
+                {
+                    Content = option.NativeName,
+                    Tag = option.Code
+                };
+                CbLanguage.Items.Add(item);
+
+                if (string.Equals(option.Code, LocalizationManager.CurrentLanguage, StringComparison.OrdinalIgnoreCase))
+                    activeItem = item;
             }
+
+            if (activeItem != null)
+                CbLanguage.SelectedItem = activeItem;
         }
         finally
         {

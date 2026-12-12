@@ -41,8 +41,6 @@
     <!-- ===================== 首选项页 ===================== -->
     <sys:String x:Key="L_Pref_Language">语言</sys:String>
     <sys:String x:Key="L_Tip_Language">应用的显示语言</sys:String>
-    <sys:String x:Key="L_Lang_English">English</sys:String>
-    <sys:String x:Key="L_Lang_Chinese">简体中文</sys:String>
 
     <sys:String x:Key="L_Pref_StartWithWindows">开机自动启动</sys:String>
     <sys:String x:Key="L_Tip_StartWithWindows">Windows 启动时自动运行 Windows Explorer Tab</sys:String>
@@ -165,7 +163,7 @@
     <sys:String x:Key="L_About_Feature_Perf">深度低占用后台引擎：实测稳态 CPU 仅 ~0.3% 单核，长跑 5 天零泄漏</sys:String>
     <sys:String x:Key="L_About_Feature_Session">支持启动自动合并散落窗口，以及关机或关光窗口后的会话快照恢复</sys:String>
     <sys:String x:Key="L_About_Feature_Reliability">关机 COM 拆解隔离防崩溃、配置原子写盘与无锁热键快照保护</sys:String>
-    <sys:String x:Key="L_About_Feature_Hotkeys">内置中英双语即时切换、开机自启双向同步、标签搜索与自定义热键</sys:String>
+    <sys:String x:Key="L_About_Feature_Hotkeys">内置 10 种语言即时切换、开机自启双向同步、标签搜索与自定义热键</sys:String>
     <sys:String x:Key="L_About_Feature_NoPatch">基于 Windows 11 原生多标签页实现，不修改任何系统文件</sys:String>
     <sys:String x:Key="L_About_Btn_GitHub">GitHub</sys:String>
     <sys:String x:Key="L_About_Btn_Issues">报告问题</sys:String>

@@ -2,8 +2,8 @@
     English UI strings.
 
     Keys are prefixed with L_ so they cannot collide with the styles and brushes that live in the
-    other merged dictionaries. Every key here MUST also exist in zh-CN.xaml - the two key sets are
-    compared by ETU-verify/packaging/check-strings.ps1.
+    other merged dictionaries. Every key here MUST also exist in every other locale dictionary in
+    Resources/Strings/ - key parity is verified by ETU-verify/packaging/check-strings.ps1.
 
     Glyph characters (&#xE713; etc.) are Segoe MDL2 Assets codepoints used as icons; keep them
     identical in every language so the layout does not shift.
@@ -45,8 +45,6 @@
     <!-- ===================== Preferences page ===================== -->
     <sys:String x:Key="L_Pref_Language">Language</sys:String>
     <sys:String x:Key="L_Tip_Language">Display language of the application</sys:String>
-    <sys:String x:Key="L_Lang_English">English</sys:String>
-    <sys:String x:Key="L_Lang_Chinese">简体中文</sys:String>
 
     <sys:String x:Key="L_Pref_StartWithWindows">Start with Windows</sys:String>
     <sys:String x:Key="L_Tip_StartWithWindows">Automatically start Windows Explorer Tab when Windows starts</sys:String>
@@ -169,7 +167,7 @@
     <sys:String x:Key="L_About_Feature_Perf">Low-overhead background engine (~0.3% single-core CPU steady state)</sys:String>
     <sys:String x:Key="L_About_Feature_Session">Startup window merging and session folder snapshot restore</sys:String>
     <sys:String x:Key="L_About_Feature_Reliability">Crash-safe shutdown teardown, atomic saves &amp; lock-free hooks</sys:String>
-    <sys:String x:Key="L_About_Feature_Hotkeys">Instant EN / ZH-CN switch, startup sync, tab search &amp; hotkeys</sys:String>
+    <sys:String x:Key="L_About_Feature_Hotkeys">10-language live UI switch, startup sync, tab search &amp; hotkeys</sys:String>
     <sys:String x:Key="L_About_Feature_NoPatch">Built on native Windows 11 tabs — zero system file patching</sys:String>
     <sys:String x:Key="L_About_Btn_GitHub">GitHub</sys:String>
     <sys:String x:Key="L_About_Btn_Issues">Issues</sys:String>

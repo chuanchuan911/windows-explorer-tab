@@ -130,7 +130,7 @@
                                                 <Storyboard>
                                                     <DoubleAnimation Storyboard.TargetProperty="Opacity" To="1" Duration="0:0:0.2"
                                                                      BeginTime="0:0:0.1" />
-                                                    <DoubleAnimation Storyboard.TargetProperty="Width" To="165" Duration="0:0:0.3">
+                                                    <DoubleAnimation Storyboard.TargetProperty="Width" To="185" Duration="0:0:0.3">
                                                         <DoubleAnimation.EasingFunction>
                                                             <CubicEase EasingMode="EaseOut" />
                                                         </DoubleAnimation.EasingFunction>
@@ -213,12 +213,9 @@
                                                         ToolTip="{DynamicResource L_Tip_Language}">
                                                 <TextBlock Text="{DynamicResource L_Pref_Language}"
                                                            VerticalAlignment="Center" Margin="0,0,10,0" />
-                                                <ComboBox x:Name="CbLanguage" Width="150"
+                                                <ComboBox x:Name="CbLanguage" Width="190"
                                                           Style="{StaticResource CustomComboBoxStyle}"
-                                                          SelectionChanged="CbLanguage_SelectionChanged">
-                                                    <ComboBoxItem Content="{DynamicResource L_Lang_English}" Tag="en" />
-                                                    <ComboBoxItem Content="{DynamicResource L_Lang_Chinese}" Tag="zh-CN" />
-                                                </ComboBox>
+                                                          SelectionChanged="CbLanguage_SelectionChanged" />
                                             </StackPanel>
 
                                             <CheckBox x:Name="CbStartWithWindows" Content="{DynamicResource L_Pref_StartWithWindows}"
